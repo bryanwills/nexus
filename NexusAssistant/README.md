@@ -16,6 +16,8 @@ Always dark, themed with Catppuccin (Mocha, Macchiato, Frappé).
 | Memory | "Remember that..." saves instantly; optional automatic learning from conversations |
 | Skills | Reusable instructions the model loads on demand; imports Claude `SKILL.md` files; five built in |
 | Plugins | Any MCP server (Streamable HTTP) reachable from the phone, e.g. over Tailscale |
+| Whiteboard | Integrated barehands whiteboard for real-time collaboration |
+| LiDAR Scanner | iOS room scanning with LiDAR (requires iPhone/iPad with LiDAR, iOS 17+) |
 | Wellbeing | Care log, focus blocks, Today screen; one gentle combined "maintenance" nudge every few hours, a daily notification limit, minimum spacing and quiet hours (Settings > Notifications) |
 | Import | Claude data export (.zip): conversations, memories, projects as skills, plus "learn about me" memory extraction |
 
