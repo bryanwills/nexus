@@ -3,7 +3,9 @@ import 'package:provider/provider.dart';
 import '../services/chat_history.dart';
 import '../services/chat_session.dart';
 import 'chat_screen.dart';
+import 'lidar_screen.dart';
 import 'settings_screen.dart';
+import 'whiteboard_screen.dart';
 
 class ChatListScreen extends StatefulWidget {
   const ChatListScreen({super.key});
@@ -87,6 +89,26 @@ class _ChatListScreenState extends State<ChatListScreen> {
       appBar: AppBar(
         title: const Text('Nexus'),
         actions: [
+          IconButton(
+            icon: const Icon(Icons.edit_note),
+            tooltip: 'Open Whiteboard',
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const WhiteboardScreen()),
+              );
+            },
+          ),
+          IconButton(
+            icon: const Icon(Icons.camera),
+            tooltip: 'LiDAR Scanner',
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const LidarScreen()),
+              );
+            },
+          ),
           IconButton(
             icon: const Icon(Icons.settings),
             onPressed: () {

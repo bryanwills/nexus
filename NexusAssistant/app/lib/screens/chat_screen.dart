@@ -4,7 +4,9 @@ import '../models/chat_message.dart';
 import '../services/chat_session.dart';
 import '../services/ollama_client.dart';
 import '../services/settings_service.dart';
+import 'lidar_screen.dart';
 import 'settings_screen.dart';
+import 'whiteboard_screen.dart';
 
 class ChatScreen extends StatefulWidget {
   final String? chatId;
@@ -91,6 +93,26 @@ class _ChatScreenState extends State<ChatScreen> {
       appBar: AppBar(
         title: const Text('Nexus'),
         actions: [
+          IconButton(
+            icon: const Icon(Icons.edit_note),
+            tooltip: 'Open Whiteboard',
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const WhiteboardScreen()),
+              );
+            },
+          ),
+          IconButton(
+            icon: const Icon(Icons.camera),
+            tooltip: 'LiDAR Scanner',
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const LidarScreen()),
+              );
+            },
+          ),
           // Model selector
           PopupMenuButton<String>(
             itemBuilder: (context) {

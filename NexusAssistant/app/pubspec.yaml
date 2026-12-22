@@ -51,6 +51,12 @@ dependencies:
   # Local settings
   shared_preferences: ^2.3.3
 
+  # URL launching for whiteboard
+  url_launcher: ^6.3.0
+
+  # LiDAR room scanning (iOS only)
+  flutter_roomplan: ^1.0.7
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
